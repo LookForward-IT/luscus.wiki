@@ -61,7 +61,7 @@ Save the layout.
 
 ## 5. Make a profile and apply it
 
-<!-- Image: the Profile tab, a device expected with its layout. -->
+![The Profile tab: the DCS A-10C profile applied, its three expected devices, each with its LED layout](https://github.com/user-attachments/assets/68c5b8f7-e3ac-4eb8-b181-ab23dc47bb01)
 
 In the **Profile** tab, choose **Add Profile** and give it a name. Under **Expected devices**, tick the devices this profile uses and choose the **LED layout** of each. A profile knows the devices it expects: if one of them is not plugged in, it tells you. Save.
 
