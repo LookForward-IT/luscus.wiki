@@ -15,6 +15,8 @@ Download `luscus.exe` from the [latest release](https://github.com/LookForward-I
 
 The tabs are on the left; this guide goes through **Devices**, **Layout** and **Profile**. Plug in your hardware before going on.
 
+**Luscus does not find your devices?** If you use HidHide, add `luscus.exe` to its list of applications: until then, your devices do not appear in Luscus at all — or, once declared, they show as not connected. HidHide knows a program by where its file is: if you move the file, or run a new version from elsewhere, add it again.
+
 ## 2. Add a device
 
 <!-- Image: the "New device" window, a model chosen. -->
