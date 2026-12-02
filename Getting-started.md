@@ -21,6 +21,7 @@ The tabs are on the left; this guide goes through **Devices**, **Layout** and **
 
 <img width="1597" height="810" alt="The New device window: the MongoosT-50CM3 chosen, its controls proposed and renamed, its drawing beside" src="https://github.com/user-attachments/assets/93856a64-1799-4eec-b02a-75081d974cb7" />
 
+![The New device window: the MongoosT-50CM3 chosen, its controls proposed and renamed, its drawing beside](https://github.com/user-attachments/assets/93856a64-1799-4eec-b02a-75081d974cb7)
 
 In the **Devices** tab, choose **Add Device**. The **New device** window opens:
 
