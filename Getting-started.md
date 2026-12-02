@@ -47,7 +47,8 @@ Nothing is assigned without your confirmation. When every step is done, save the
 
 ## 4. Make a layout
 
-<!-- Image: the Layout tab, a LED and its rules. -->
+![The Layout tab: the throttle's layout, a layer over the base while Air Brake is North or South, LED B6 and its rules, each direction with its colour](https://github.com/user-attachments/assets/840dc919-52de-418b-a965-e13f45f682fe)
+
 
 In the **Layout** tab, choose **Add Layout**, give it a name, and choose its **Device**. The LEDs of the device are listed, each with its rules:
 
