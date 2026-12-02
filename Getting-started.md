@@ -29,7 +29,7 @@ In the **Devices** tab, choose **Add Device**. The **New device** window opens:
 
 Then say where the device is plugged in, under **Connected to**: Luscus reads it from there. A device plugged into the `AUX` port of another one is that device's secondary. Save.
 
-**Name the controls your way.** Each control can be renamed to your liking, in the proposal or later in the device's **Controls**. A name belongs to the device, not to a profile: it is the same in every profile, so choose names that suit all your aircraft — or neutral ones. In the picture, the controls bear names from the A-10C, by taste: a choice made for the aircraft flown most.
+**Name the controls your way.** Each control can be renamed to your liking, in the proposal or later in the device's **Controls**. A name belongs to the device, not to a profile: it is the same in every profile, so choose names that suit all your aircraft — or neutral ones. In the pictures of this guide, the controls bear names from the A-10C, by taste: a choice made for the aircraft flown most.
 
 ## 3. Assign its inputs
 
